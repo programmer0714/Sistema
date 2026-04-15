@@ -34,39 +34,45 @@
 | Font Awesome | Íconos vectoriales |
 | Google Fonts | Tipografías personalizadas |
 
-## 📂 Estructura del proyecto
+# Sistema de Gestión Web - Laboratorio Git
+
+[cite_start]Este proyecto forma parte del laboratorio de **Introducción al control de versiones** para la especialidad de Ingeniería de Sistemas e Informática en **SENATI**[cite: 5]. [cite_start]El objetivo principal es implementar el flujo de trabajo esencial de Git y GitHub[cite: 7].
+
+## 🚀 Estructura del Proyecto
+
+A continuación se detalla la organización de los archivos y carpetas del sistema:
+
+```text
 Sistema/
-## 📂 Estructura del proyecto
-Sistema/
 │
-├── index.html # Página principal
+├── index.html          # Página principal del sistema
 │
-├── css/
-│ ├── bootstrap.css # Estilos de Bootstrap
-│ ├── style.css # Estilos principales
-│ ├── responsive.css # Estilos responsivos
-│ └── font-awesome.min.css # Íconos
+├── css/                # Hojas de estilo
+│   ├── bootstrap.css   # Estilos de Framework Bootstrap
+│   ├── style.css       # Estilos personalizados principales
+│   ├── responsive.css  # Adaptabilidad para dispositivos móviles
+│   └── font-awesome.min.css # Librería de íconos
 │
-├── js/
-│ ├── jquery-3.2.1.min.js
-│ ├── bootstrap.min.js
-│ └── theme.js # Funcionalidades personalizadas
+├── js/                 # Scripts de funcionalidad
+│   ├── jquery-3.2.1.min.js
+│   ├── bootstrap.min.js
+│   └── theme.js        # Funciones personalizadas del tema
 │
-├── img/ # Imágenes del sitio
-│ ├── product/ # Imágenes de productos
-│ ├── favicon.png
-│ └── logo.png
+├── img/                # Recursos gráficos e imágenes
+│   ├── product/        # Galería de imágenes de productos
+│   ├── favicon.png     # Icono de la pestaña del navegador
+│   └── logo.png        # Logo oficial del sistema
 │
-├── vendors/ # Librerías externas
-│ ├── owl-carousel/
-│ ├── nice-select/
-│ ├── lightbox/
-│ └── counter-up/
+├── vendors/            # Librerías y plugins externos de terceros
+│   ├── owl-carousel/   # Slider/Carrusel de imágenes
+│   ├── nice-select/    # Estilos para menús desplegables
+│   ├── lightbox/       # Visor de imágenes emergentes
+│   └── counter-up/     # Animación de contadores numéricos
 │
-└── blog/ # Imágenes del blog (opcional)
-├── b1.jpg
-├── b2.jpg
-└── b3.jpg
+└── blog/               # Contenido multimedia del blog
+    ├── b1.jpg
+    ├── b2.jpg
+    └── b3.jpg
 
 
 ## 🚀 Instalación y uso
