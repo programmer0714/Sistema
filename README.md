@@ -36,20 +36,37 @@
 
 ## 📂 Estructura del proyecto
 Sistema/
+## 📂 Estructura del proyecto
+Sistema/
+│
 ├── index.html # Página principal
+│
 ├── css/
 │ ├── bootstrap.css # Estilos de Bootstrap
 │ ├── style.css # Estilos principales
 │ ├── responsive.css # Estilos responsivos
 │ └── font-awesome.min.css # Íconos
+│
 ├── js/
 │ ├── jquery-3.2.1.min.js
 │ ├── bootstrap.min.js
 │ └── theme.js # Funcionalidades personalizadas
+│
 ├── img/ # Imágenes del sitio
 │ ├── product/ # Imágenes de productos
-│ └── b1.jpg, b2.jpg... # Imágenes del blog
-└── vendors/ # Librerías externas
+│ ├── favicon.png
+│ └── logo.png
+│
+├── vendors/ # Librerías externas
+│ ├── owl-carousel/
+│ ├── nice-select/
+│ ├── lightbox/
+│ └── counter-up/
+│
+└── blog/ # Imágenes del blog (opcional)
+├── b1.jpg
+├── b2.jpg
+└── b3.jpg
 
 
 ## 🚀 Instalación y uso
